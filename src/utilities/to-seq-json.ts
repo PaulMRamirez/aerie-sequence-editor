@@ -1,5 +1,5 @@
 import type { SyntaxNode, Tree, TreeCursor } from '@lezer/common';
-import type { CommandDictionary } from '@nasa-jpl/aerie-ampcs';
+import type { CommandDictionary } from '@nasa-jpl/plandev-ampcs';
 import type {
   Args,
   BooleanArgument,

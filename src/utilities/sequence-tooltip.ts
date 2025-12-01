@@ -2,7 +2,7 @@ import { syntaxTree } from '@codemirror/language';
 import type { Extension } from '@codemirror/state';
 import { hoverTooltip, type EditorView, type Tooltip } from '@codemirror/view';
 import type { SyntaxNode } from '@lezer/common';
-import type { CommandDictionary, FswCommand, HwCommand } from '@nasa-jpl/aerie-ampcs';
+import type { CommandDictionary, FswCommand, HwCommand } from '@nasa-jpl/plandev-ampcs';
 import ArgumentTooltip from '../lib/ArgumentTooltip.svelte';
 import CommandTooltip from '../lib/CommandTooltip.svelte';
 

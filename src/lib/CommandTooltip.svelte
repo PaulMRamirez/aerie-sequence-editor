@@ -1,7 +1,7 @@
 <svelte:options immutable={true} />
 
 <script lang="ts">
-  import type { FswCommand, HwCommand } from '@nasa-jpl/aerie-ampcs';
+  import type { FswCommand, HwCommand } from '@nasa-jpl/plandev-ampcs';
 
   export let command: FswCommand | HwCommand;
 

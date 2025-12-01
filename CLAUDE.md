@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Aerie Sequence Editor is a web-based editor for creating and editing sequences used in NASA's Aerie mission planning system. It provides a dual-pane interface with a custom sequence language editor (top) and a Seq JSON preview (bottom), supporting real-time conversion between the two formats.
+PlanDev Sequence Editor is a web-based editor for creating and editing sequences used in NASA's PlanDev mission planning system. It provides a dual-pane interface with a custom sequence language editor (top) and a Seq JSON preview (bottom), supporting real-time conversion between the two formats.
 
 ## Tech Stack
 
@@ -64,7 +64,7 @@ npm run preview      # Preview production build
 
 ## Key Dependencies
 
-- `@nasa-jpl/aerie-ampcs`: AMPCS command dictionary parsing library
+- `@nasa-jpl/plandev-ampcs`: AMPCS command dictionary parsing library
 - `@nasa-jpl/seq-json-schema`: Seq JSON schema definitions
 - `@nasa-jpl/stellar`: NASA JPL design system components
 - `codemirror-lang-sequence`: Local package defining the custom sequence language grammar

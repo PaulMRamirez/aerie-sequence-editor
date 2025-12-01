@@ -1,7 +1,7 @@
 <svelte:options immutable={true} />
 
 <script lang="ts">
-  import type { CommandDictionary, FswCommandArgument } from '@nasa-jpl/aerie-ampcs';
+  import type { CommandDictionary, FswCommandArgument } from '@nasa-jpl/plandev-ampcs';
   import { getAllEnumSymbols } from '../utilities/sequence-linter';
 
   export let arg: FswCommandArgument;

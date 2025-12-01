@@ -6,7 +6,7 @@
   import { lintGutter } from '@codemirror/lint';
   import { Compartment } from '@codemirror/state';
   import type { ViewUpdate } from '@codemirror/view';
-  import type { CommandDictionary } from '@nasa-jpl/aerie-ampcs';
+  import type { CommandDictionary } from '@nasa-jpl/plandev-ampcs';
   import { basicSetup, EditorView } from 'codemirror';
   import { seq } from 'codemirror-lang-sequence';
   import { debounce } from 'lodash-es';

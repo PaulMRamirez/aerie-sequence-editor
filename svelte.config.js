@@ -3,7 +3,7 @@ import { vitePreprocess } from '@sveltejs/kit/vite';
 
 /** @type {import('@sveltejs/kit').Config} */
 const config = {
-  kit: { adapter: adapter(), paths: { base: '/aerie-sequence-editor' } },
+  kit: { adapter: adapter(), paths: { base: '/plandev-sequence-editor' } },
   preprocess: vitePreprocess(),
 };
 

@@ -1,4 +1,4 @@
-# aerie-sequence-editor
+# plandev-sequence-editor
 
 ## Develop
 

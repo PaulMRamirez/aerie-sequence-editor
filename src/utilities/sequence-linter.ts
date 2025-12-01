@@ -2,7 +2,7 @@ import { syntaxTree } from '@codemirror/language';
 import { linter, type Diagnostic } from '@codemirror/lint';
 import type { Extension } from '@codemirror/state';
 import type { TreeCursor } from '@lezer/common';
-import type { CommandDictionary, EnumMap, FswCommand, HwCommand } from '@nasa-jpl/aerie-ampcs';
+import type { CommandDictionary, EnumMap, FswCommand, HwCommand } from '@nasa-jpl/plandev-ampcs';
 
 /**
  * Helper that returns all valid enum symbols from a command dictionary enum map, for a given enum name.
